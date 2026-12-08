@@ -1,6 +1,6 @@
 # Telomore
 This repository contains the scripts required to produce the results in the paper:
-"Tying up loose ends: Recovering thousands of missing telomeres from Streptomyces and other Streptomycetaceae genomes"
+"Recovering thousands of missing telomeres from Streptomycetaceae genomes"
 
 This repository contains:
 * clustering: Scripts required to cluster telomeres
